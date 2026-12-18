@@ -9,7 +9,8 @@ class Wallet:
         return self.balance
 
     def increase_balance(self):
-        return self.balance + 1000
+        self.balance = self.balance + 1000
+        return self.balance
 
     def remove_balance(self, val):
         self.balance = self.balance - val
