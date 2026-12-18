@@ -17,5 +17,5 @@ def test_setbalance():
 
 def test_increase_balance():
     obj = Wallet(0)
-    obj.increase_balance(0)
+    obj.increase_balance()
     assert obj.get_balance() == 1000
